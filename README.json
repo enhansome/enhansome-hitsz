@@ -392,7 +392,7 @@
                     "open_issues": 15,
                     "owner": "chenx-dust",
                     "repo": "EZ4Connect",
-                    "stars": 563,
+                    "stars": 564,
                     "topics": [
                       "atrust",
                       "easyconnect",
@@ -415,7 +415,7 @@
                 "open_issues": 17,
                 "owner": "Mythologyli",
                 "repo": "zju-connect",
-                "stars": 841,
+                "stars": 842,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:51:12.000Z"
@@ -460,7 +460,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:39:58.392Z",
+    "last_updated": "2026-11-29T22:58:36.804Z",
     "original_repository_info": {
       "archived": false,
       "description": "HITSZ 有关的脚本、作业与笔记等资源合集",
