@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "HITSZ-OpenCS",
             "repo": "HITSZ-OpenCS",
-            "stars": 1936,
+            "stars": 1935,
             "topics": []
           },
           "first_seen": "2026-08-29T00:51:12.000Z"
@@ -61,7 +61,7 @@
             "open_issues": 0,
             "owner": "muhac",
             "repo": "hitsz-eie-codes",
-            "stars": 32,
+            "stars": 31,
             "topics": [
               "communication-engineering",
               "electrical-engineering"
@@ -323,7 +323,7 @@
                     "language": "Go",
                     "license": "MIT",
                     "last_commit": "2026-10-01T16:28:59Z",
-                    "open_issues": 1,
+                    "open_issues": 0,
                     "owner": "DustinChen04",
                     "repo": "hitsz-srun-login",
                     "stars": 13,
@@ -356,7 +356,7 @@
                 "open_issues": 185,
                 "owner": "docker-easyconnect",
                 "repo": "docker-easyconnect",
-                "stars": 5630,
+                "stars": 5634,
                 "topics": [
                   "docker",
                   "docker-container",
@@ -389,10 +389,10 @@
                     "language": "C++",
                     "license": "GPL-3.0",
                     "last_commit": "2026-09-08T05:10:26Z",
-                    "open_issues": 15,
+                    "open_issues": 16,
                     "owner": "chenx-dust",
                     "repo": "EZ4Connect",
-                    "stars": 564,
+                    "stars": 568,
                     "topics": [
                       "atrust",
                       "easyconnect",
@@ -412,7 +412,7 @@
                 "language": "Go",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-01T14:51:02Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "Mythologyli",
                 "repo": "zju-connect",
                 "stars": 842,
@@ -460,7 +460,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:58:36.804Z",
+    "last_updated": "2026-12-01T07:29:43.888Z",
     "original_repository_info": {
       "archived": false,
       "description": "HITSZ 有关的脚本、作业与笔记等资源合集",
