@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "HITSZ-OpenCS",
             "repo": "HITSZ-OpenCS",
-            "stars": 1935,
+            "stars": 1936,
             "topics": []
           },
           "first_seen": "2026-08-29T00:51:12.000Z"
@@ -353,7 +353,7 @@
                 "language": "Shell",
                 "license": "WTFPL",
                 "last_commit": "2026-03-11T01:46:06Z",
-                "open_issues": 185,
+                "open_issues": 186,
                 "owner": "docker-easyconnect",
                 "repo": "docker-easyconnect",
                 "stars": 5634,
@@ -392,7 +392,7 @@
                     "open_issues": 16,
                     "owner": "chenx-dust",
                     "repo": "EZ4Connect",
-                    "stars": 568,
+                    "stars": 570,
                     "topics": [
                       "atrust",
                       "easyconnect",
@@ -415,7 +415,7 @@
                 "open_issues": 18,
                 "owner": "Mythologyli",
                 "repo": "zju-connect",
-                "stars": 842,
+                "stars": 844,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:51:12.000Z"
@@ -460,7 +460,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:29:43.888Z",
+    "last_updated": "2026-12-02T14:17:41.084Z",
     "original_repository_info": {
       "archived": false,
       "description": "HITSZ 有关的脚本、作业与笔记等资源合集",
